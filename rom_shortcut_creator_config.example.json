@@ -1,0 +1,13 @@
+{
+  "rom_dir": "",
+  "output_dir": "",
+  "emulator_path": "",
+  "extra_args": "",
+  "arg_template": "{rom} {extra}",
+  "extensions": ".chd,.iso,.rvz,.gcz,.wbfs,.bin,.cue,.cso,.nkit.iso,.wia,.elf",
+  "profile": "Custom",
+  "api_key": "",
+  "local_artwork": "",
+  "icon_cache_root": "",
+  "recursive": true
+}
